@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DJ Bakeitecture – Designed with Love, Built with Flavor</title>
+  <meta name="description" content="Premium bakery portfolio – DJ Bakeitecture. Custom cakes, donuts, muffins and more."/>
+  <link rel="stylesheet" href="style.css"/>
+  <!-- Google Fonts: Playfair Display + Lato -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR – Floating glassmorphic navigation bar
+  ============================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+
+      <!-- Logo (replace image src or swap with SVG) -->
+      <div class="nav-logo">
+        <span class="logo-icon">🎂</span>
+        <span class="logo-text">DJ Bakeitecture</span>
+      </div>
+
+      <!-- Center links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"     class="nav-link" onclick="closeMenu()">Home</a></li>
+        <li><a href="#products" class="nav-link" onclick="closeMenu()">Products</a></li>
+        <li><a href="#about"    class="nav-link" onclick="closeMenu()">About</a></li>
+        <li><a href="#contact"  class="nav-link" onclick="closeMenu()">Contact</a></li>
+      </ul>
+
+      <!-- Right CTA -->
+      <a href="https://forms.google.com" target="_blank" class="btn btn-nav" id="googleFormLink">
+        Order Now
+      </a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </nav><!-- /navbar -->
+
+
+  <!-- ============================================================
+       HERO SECTION – Full-screen product slideshow
+  ============================================================ -->
+  <section class="hero" id="home">
+
+    <!-- Slideshow wrapper -->
+    <div class="slideshow" id="slideshow">
+
+      <!-- SLIDES – Replace 'data-bg' URLs with real product images -->
+      <div class="slide active"
+           data-bg="assets/cakes/all.jpeg"
+           style="background-image:url('assets/cakes/all.jpeg')">
+        <div class="slide-label">Available Cakes</div>
+      </div>
+
+      <div class="slide"
+           data-bg="assets/cakes/muffins.png"
+           style="background-image:url('assets/cakes/muffins.png')">
+        <div class="slide-label">Muffins</div>
+      </div>
+
+      <div class="slide"
+           data-bg="assets/cakes/tacos.png"
+           style="background-image:url('assets/cakes/tacos.png')">
+        <div class="slide-label">Tacos</div>
+      </div>
+
+      <div class="slide"
+           data-bg="assets/cakes/Bomboloni.png"
+           style="background-image:url('assets/cakes/Bomboloni.png')">
+        <div class="slide-label">Bomboloni</div>
+      </div>
+
+      <div class="slide"
+           data-bg="assets/cakes/cake-5.png"
+           style="background-image:url('assets/cakes/cake-5.png')">
+        <div class="slide-label">Dry Fruit Cake</div>
+      </div>
+
+      <div class="slide"
+           data-bg="assets/cakes/glass-cake.png"
+           style="background-image:url('assets/cakes/glass-cake.png')">
+        <div class="slide-label">Glass Cake</div>
+      </div>
+
+      <div class="slide"
+           data-bg="assets/cakes/cake-1.png"
+           style="background-image:url('assets/cakes/cake-1.png')">
+        <div class="slide-label">Customized Cake</div>
+      </div>
+
+      <div class="slide"
+           data-bg="assets/cakes/Sponge.png"
+           style="background-image:url('assets/cakes/Sponge.png')">
+        <div class="slide-label">Sponge Cake</div>
+      </div>
+
+      <!-- Glassmorphic overlay with branding -->
+      <div class="hero-overlay">
+        <div class="hero-content float-anim">
+          <p class="hero-sub">Welcome to</p>
+          <h1 class="hero-title">DJ Bakeitecture</h1>
+          <p class="hero-tagline">Designed with Love, Built with Flavor</p>
+          <!-- Replace href with your Google Form link -->
+          <a href="https://forms.google.com" target="_blank" class="btn btn-hero" id="heroOrderBtn">
+            Order Now ✨
+          </a>
+        </div>
+      </div>
+
+      <!-- Prev / Next arrows -->
+      <button class="slide-arrow prev" id="prevSlide" aria-label="Previous slide">&#8592;</button>
+      <button class="slide-arrow next" id="nextSlide" aria-label="Next slide">&#8594;</button>
+
+      <!-- Indicator dots -->
+      <div class="slide-dots" id="slideDots"></div>
+
+    </div><!-- /slideshow -->
+
+    <!-- Info strip below slideshow -->
+    <div class="hero-info">
+      <div class="info-item">
+        <span class="info-icon">📍</span>
+        <!-- Replace with real address -->
+        <span>Maheshpur, Sanhaula, Bhagalpur</span>
+      </div>
+      <div class="info-item">
+        <span class="info-icon">📞</span>
+        <!-- Replace with real phone -->
+        <span>8521699376</span>
+      </div>
+      <div class="info-item">
+        <span class="info-icon">🕐</span>
+        <!-- Replace with real hours -->
+        <span>Mon–Sat: 10 AM – 5 PM</span>
+      </div>
+    </div>
+
+  </section><!-- /hero -->
+
+
+  <!-- ============================================================
+       PRODUCTS SECTION – Glassmorphic product cards grid
+  ============================================================ -->
+  <section class="products section-pad reveal" id="products">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="section-eyebrow">Our Specialties</p>
+        <h2 class="section-title">Handcrafted <em>Delights</em></h2>
+        <p class="section-desc">Every item is baked fresh with premium ingredients and crafted with love.</p>
+      </div>
+
+      <!-- Product cards grid -->
+      <!-- To add/edit products: update each .product-card below -->
+      <div class="products-grid">
+
+        <!-- Card 1: Donut -->
+        <div class="product-card reveal">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&q=80"
+                 alt="Donut" loading="lazy"/>
+          </div>
+          <div class="card-body">
+            <h3>Classic Donuts</h3>
+            <p>Fluffy, glazed rings dusted with powdered sugar, sprinkles, or chocolate drizzle. A timeless crowd-pleaser.</p>
+          </div>
+        </div>
+
+        <!-- Card 2: Muffin -->
+        <div class="product-card reveal">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=600&q=80"
+                 alt="Muffin" loading="lazy"/>
+          </div>
+          <div class="card-body">
+            <h3>Gourmet Muffins</h3>
+            <p>Moist and pillowy muffins in blueberry, chocolate chip, and vanilla bean — baked fresh every morning.</p>
+          </div>
+        </div>
+
+        <!-- Card 3: Taco -->
+        <div class="product-card reveal">
+          <div class="card-img-wrap">
+            <img src="assets/cakes/tacos.png"
+                 alt="Taco" loading="lazy"/>
+          </div>
+          <div class="card-body">
+            <h3>Bakery Tacos</h3>
+            <p>Our signature sweet dessert tacos with crispy shells filled with cream, fruit, and indulgent toppings.</p>
+          </div>
+        </div>
+
+        <!-- Card 4: Brownies -->
+        <div class="product-card reveal">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=600&q=80"
+                 alt="Brownies" loading="lazy"/>
+          </div>
+          <div class="card-body">
+            <h3>Fudge Brownies</h3>
+            <p>Dense, rich and irresistibly chocolatey. Our brownies have the perfect balance of crispy edges and gooey centers.</p>
+          </div>
+        </div>
+
+        <!-- Card 5: Bomboloni -->
+        <div class="product-card reveal">
+          <div class="card-img-wrap">
+            <img src="assets/cakes/Bomboloni.png"
+                 alt="Bomboloni" loading="lazy"/>
+          </div>
+          <div class="card-body">
+            <h3>Bomboloni</h3>
+            <p>Italian-style filled doughnuts, bursting with custard, Nutella, or fresh jam — soft, airy, and indulgent.</p>
+          </div>
+        </div>
+
+        <!-- Card 6: Glass Cake -->
+        <div class="product-card reveal">
+          <div class="card-img-wrap">
+            <img src="assets/cakes/glass-cake.png"
+                 alt="Glass Cake" loading="lazy"/>
+          </div>
+          <div class="card-body">
+            <h3>Glass Cake</h3>
+            <p>The internet's most stunning cake — layers of transparent jelly encasing edible blooms and vivid colors.</p>
+          </div>
+        </div>
+
+        <!-- Card 7: Customized Cake -->
+        <div class="product-card reveal">
+          <div class="card-img-wrap">
+            <img src="assets/cakes/cake-1.png"
+                 alt="Customized Cake" loading="lazy"/>
+          </div>
+          <div class="card-body">
+            <h3>Customized Cakes</h3>
+            <p>Fully bespoke cakes designed for birthdays, weddings, and milestones — crafted exactly to your vision.</p>
+          </div>
+        </div>
+
+        <!-- Card 8: Sponge Cake -->
+        <div class="product-card reveal">
+          <div class="card-img-wrap">
+            <img src="assets/cakes/Sponge.png"
+                 alt="Sponge Cake" loading="lazy"/>
+          </div>
+          <div class="card-body">
+            <h3>Sponge Cakes</h3>
+            <p>Light, airy sponge layered with fresh cream and seasonal fruits — elegant simplicity at its finest.</p>
+          </div>
+        </div>
+
+      </div><!-- /products-grid -->
+    </div>
+  </section><!-- /products -->
+
+
+  <!-- ============================================================
+       IMPORTANT NOTICE SECTION
+  ============================================================ -->
+  <section class="notice-section section-pad reveal">
+    <div class="container">
+      <div class="notice-card glass-card">
+        <div class="notice-icon">🚫🛵</div>
+        <h3 class="notice-title">Important Notice</h3>
+        <p class="notice-text">
+          All cakes and bakery products are available for <strong>pickup only</strong>.
+          Customers must collect their order from the shop or home location.
+          <strong>Delivery service is currently not available.</strong>
+          <strong>Every cake at DJ Bakeitecture is 100% Eggless and Pure Vegetarian.</strong>
+        </p>
+      </div>
+    </div>
+  </section><!-- /notice -->
+
+
+  <!-- ============================================================
+       ORDER CTA SECTION
+  ============================================================ -->
+  <section class="order-section section-pad reveal">
+    <div class="container">
+      <div class="order-inner">
+        <p class="section-eyebrow">Place Your Order</p>
+        <h2 class="section-title">Ready to Order Your <em>Favorite Treat?</em></h2>
+        <p class="order-desc">Fill out our easy order form and we'll get back to you with a confirmation. All orders are made fresh!</p>
+        <!-- Replace href with actual Google Form link -->
+        <a href="https://forms.google.com" target="_blank" class="btn btn-primary" id="orderFormBtn">
+          Order Now 🎂
+        </a>
+      </div>
+    </div>
+  </section><!-- /order -->
+
+
+  <!-- ============================================================
+       ABOUT OWNER SECTION
+  ============================================================ -->
+  <section class="about section-pad reveal" id="about">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="section-eyebrow">Meet the Baker</p>
+        <h2 class="section-title">The <em>Heart</em> Behind It All</h2>
+      </div>
+
+      <div class="about-card glass-card">
+        <!-- Replace src with real owner photo -->
+        <div class="owner-photo-wrap">
+          <img src="assets/founder.jpeg"
+               alt="Owner Photo" class="owner-photo" loading="lazy"/>
+        </div>
+        <div class="owner-info">
+          <!-- Replace with real owner name -->
+          <h3 class="owner-name">Ritika Raj - DJ</h3>
+          <p class="owner-role">Founder & Baker · DJ Bakeitecture</p>
+          <!-- Replace with real bio -->
+          <p class="owner-bio">
+            Passionate baker and creator behind DJ Bakeitecture. Every product is crafted with creativity,
+            precision and love — turning ordinary desserts into memorable experiences. With years of
+            artisanal baking expertise, each treat tells a delicious story worth savoring.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section><!-- /about -->
+
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section class="contact section-pad reveal" id="contact">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="section-eyebrow">Get in Touch</p>
+        <h2 class="section-title">We'd <em>Love</em> to Hear From You</h2>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Address -->
+        <div class="contact-card glass-card reveal">
+          <div class="contact-icon">📍</div>
+          <h4>Find Us</h4>
+          <!-- Replace with real address -->
+          <p>At: Maheshpur<br/>Sanhaula, Bhagalpur – 813205</p>
+        </div>
+
+        <!-- Phone -->
+        <div class="contact-card glass-card reveal">
+          <div class="contact-icon">📞</div>
+          <h4>Call Us</h4>
+          <!-- Replace with real phone -->
+          <p><a href="tel:+919876543210">+91 8521699376</a></p>
+        </div>
+
+        <!-- Email -->
+        <div class="contact-card glass-card reveal">
+          <div class="contact-icon">✉️</div>
+          <h4>Email Us</h4>
+          <!-- Replace with real email -->
+          <p><a href="ritikaritika8521@gmail.com">ritikaritika8521@gmail.com</a></p>
+        </div>
+
+        <!-- Social Media -->
+        <div class="contact-card glass-card reveal">
+          <div class="contact-icon">🌸</div>
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <!-- Replace # with real profile URLs -->
+            <a href="#" target="_blank" class="social-btn" aria-label="Instagram">📸 Instagram</a>
+            <a href="#" target="_blank" class="social-btn" aria-label="Facebook">💙 Facebook</a>
+            <a href="#" target="_blank" class="social-btn" aria-label="WhatsApp">💬 WhatsApp</a>
+          </div>
+        </div>
+
+      </div><!-- /contact-grid -->
+    </div>
+  </section><!-- /contact -->
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-icon">🎂</span>
+        <span class="logo-text">DJ Bakeitecture</span>
+      </div>
+      <p class="footer-tagline">Designed with Love, Built with Flavor</p>
+      <p class="footer-copy">&copy; <span id="footerYear"></span> DJ Bakeitecture. All rights reserved.</p>
+    </div>
+  </footer><!-- /footer -->
+
+
+  <script src="script.js"></script>
+</body>
+</html>
